@@ -1,0 +1,11 @@
+# Archivos ignorados
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+venv/
+__pycache__/
+*.log
+.idea/
+.vscode/
